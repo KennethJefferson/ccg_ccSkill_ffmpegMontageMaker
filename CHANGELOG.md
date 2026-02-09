@@ -5,6 +5,22 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.1.0] - 2026-02-09
+
+### Added
+
+- Per-clip-pair transition control via `build_montage.py` - mix hard cuts with any xfade effect within a single montage
+- Beat-synced morph montage builder (`build_montage3.py`) with audio onset detection
+- Low-frequency energy-based beat detection (bandpass 40-200Hz, adaptive peak picking)
+- BPM estimation via median beat interval analysis
+- Beat grid snapping with phase alignment scoring
+- Transition beat selection with configurable minimum clean playback constraint
+- Variable per-clip trim durations derived from beat spacing
+- Audio muxing into final montage output (`-shortest` for sync)
+- Crop-to-fill vertical video processing (1080x1920, no black bars)
+- Clip exclusion lists to prevent reuse across multiple montages
+- Dissolve morph xfade chain builder with beat-timed offsets
+
 ## [1.0.0] - 2026-02-08
 
 ### Added
